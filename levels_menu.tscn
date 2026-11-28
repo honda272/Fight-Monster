@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://dynxl314b43f6"]
+
+[ext_resource type="Script" uid="uid://chp7xq4mv15ya" path="res://level_menu.gd" id="1_fpmk7"]
+
+[node name="LevelsMenu" type="Control" unique_id=387352642]
+layout_mode = 3
+anchor_left = 0.514
+anchor_top = 0.5
+anchor_right = 0.514
+anchor_bottom = 0.5
+offset_left = -36.12799
+offset_top = -20.0
+offset_right = 36.87201
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fpmk7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=272862847]
+layout_mode = 0
+offset_left = -554.0
+offset_top = -302.0
+offset_right = 590.0
+offset_bottom = 329.0
+color = Color(0, 0, 0, 1)
+
+[node name="GridContainer" type="GridContainer" parent="ColorRect" unique_id=865160078]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -44.0
+offset_top = -197.5
+offset_right = 42.0
+offset_bottom = 250.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="ColorRect/GridContainer" unique_id=862069201]
+layout_mode = 2
+text = "level 1
+"
+
+[node name="Button2" type="Button" parent="ColorRect/GridContainer" unique_id=33240034]
+layout_mode = 2
+text = "level 2"
+
+[node name="Button3" type="Button" parent="ColorRect/GridContainer" unique_id=2048999719]
+layout_mode = 2
+disabled = true
+text = "level 3"
+
+[node name="Button4" type="Button" parent="ColorRect/GridContainer" unique_id=2110019328]
+layout_mode = 2
+disabled = true
+text = "level 4"
+
+[node name="Button5" type="Button" parent="ColorRect/GridContainer" unique_id=2065028694]
+layout_mode = 2
+disabled = true
+text = "level 5"
+
+[node name="Button6" type="Button" parent="ColorRect/GridContainer" unique_id=743871301]
+layout_mode = 2
+disabled = true
+text = "level 6"
+
+[node name="Button7" type="Button" parent="ColorRect/GridContainer" unique_id=338833685]
+layout_mode = 2
+disabled = true
+text = "level 7"
+
+[node name="Button8" type="Button" parent="ColorRect/GridContainer" unique_id=740953027]
+layout_mode = 2
+disabled = true
+text = "level 8"
+
+[node name="Button9" type="Button" parent="ColorRect/GridContainer" unique_id=1413655554]
+layout_mode = 2
+disabled = true
+text = "level 9"
+
+[node name="Button10" type="Button" parent="ColorRect/GridContainer" unique_id=11499540]
+layout_mode = 2
+disabled = true
+text = "level 10"
+
+[connection signal="pressed" from="ColorRect/GridContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="ColorRect/GridContainer/Button2" to="." method="_on_button_2_pressed"]

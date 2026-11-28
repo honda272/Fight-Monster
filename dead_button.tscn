@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dlielb4ufe36"]
+
+[ext_resource type="Script" uid="uid://b45cgvtd1llch" path="res://dead_button.gd" id="1_t3ump"]
+
+[node name="DEAD BUTTON" type="Control" unique_id=355561564]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_t3ump")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=888290720]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8356936, 0, 0.013097436, 1)
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1269055300]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.5
+offset_top = -98.0
+offset_right = 31.0
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button2" type="Button" parent="GridContainer" unique_id=951627130]
+layout_mode = 2
+text = "MAIN MENU"
+
+[connection signal="pressed" from="GridContainer/Button2" to="." method="_on_button_2_pressed"]

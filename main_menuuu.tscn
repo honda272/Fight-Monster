@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://crsuk30ijoagr"]
+
+[ext_resource type="PackedScene" uid="uid://cpn5ih33rxbcd" path="res://main_menu.tscn" id="1_l6yga"]
+
+[node name="MainMenu" unique_id=1444215593 instance=ExtResource("1_l6yga")]

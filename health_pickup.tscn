@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ctvrart0af3fy"]
+
+[ext_resource type="Texture2D" uid="uid://d1wpqt1kwfnpk" path="res://Icons_10.png" id="1_01648"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_paayb"]
+radius = 12.0415945
+
+[node name="HealthPickup" type="Area2D" unique_id=826742208 groups=["health"]]
+collision_mask = 2
+
+[node name="Icons10" type="Sprite2D" parent="." unique_id=477005991]
+texture = ExtResource("1_01648")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1152524542]
+shape = SubResource("CircleShape2D_paayb")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

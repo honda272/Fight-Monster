@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://2eony30qplme"]
+
+[ext_resource type="Script" uid="uid://brfo8ctnyqu1o" path="res://control.gd" id="1_62e2m"]
+[ext_resource type="Texture2D" uid="uid://dnlqdldu8xo02" path="res://Untitled44_20250630000109.png" id="2_qtu10"]
+
+[sub_resource type="Animation" id="Animation_ee4bf"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CenterContainer/Sprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_kbped"]
+resource_name = "splash"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CenterContainer/Sprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1, 2, 4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fj5cn"]
+_data = {
+&"RESET": SubResource("Animation_ee4bf"),
+&"splash": SubResource("Animation_kbped")
+}
+
+[node name="Control" type="Control" unique_id=979030837]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_62e2m")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=428983558]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0.003921569, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2129015484]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -5.5
+offset_right = -5.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer" unique_id=1185777]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(12.000006, -15.499985)
+scale = Vector2(0.28515622, 0.31255344)
+texture = ExtResource("2_qtu10")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=398753800]
+libraries/ = SubResource("AnimationLibrary_fj5cn")
+autoplay = &"splash"
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
