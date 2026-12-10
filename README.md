@@ -1,5 +1,6 @@
-# Fight Monster
+                                                   # Fight Monster
 ##This is a simple mini-game.
+
 ###screenshot
 
 ##First, the challenges I faced:
@@ -7,6 +8,7 @@
 
 ##Second, the game’s concept:
 ###a samurai living in a luxurious house is suddenly invaded by zombies and goblins. He must defend both his home and himself—and he succeeds.
+
 ####screenshot
 
 ##Third, how I built the game:
