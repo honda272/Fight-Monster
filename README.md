@@ -1,4 +1,4 @@
-<h1 algin="center">#Fight Monster</h1>
+# Fight Monster 
  This is a simple mini-game.
 
 ### screenshot
