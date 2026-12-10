@@ -1,4 +1,4 @@
-                                                   # Fight Monster
+<h1 algin="center"># Fight Monster
 ##This is a simple mini-game.
 
 ###screenshot
