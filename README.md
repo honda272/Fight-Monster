@@ -1,5 +1,5 @@
-<h1 algin="center"># Fight Monster</h1>
-## This is a simple mini-game.
+<h1 algin="center">#Fight Monster</h1>
+ This is a simple mini-game.
 
 ### screenshot
 <img width="1258" height="722" alt="Screenshot 2026-12-10 234233" src="https://github.com/user-attachments/assets/1bc57534-62d6-4764-88c6-471b93e6fc33" />
