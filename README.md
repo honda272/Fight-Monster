@@ -1,18 +1,18 @@
 <h1 algin="center"># Fight Monster</h1>
 ##This is a simple mini-game.
 
-###screenshot
+### screenshot
 <img width="1258" height="722" alt="Screenshot 2026-12-10 234233" src="https://github.com/user-attachments/assets/1bc57534-62d6-4764-88c6-471b93e6fc33" />
 
 
 
-##First, the challenges I faced:
-###this was the first game I ever created using Godot. It was quite difficult because I didn’t know the names of the tools or how to use them, but I managed to learn.
+## First, the challenges I faced:
+### This was the first game I ever created using Godot. It was quite difficult because I didn’t know the names of the tools or how to use them, but I managed to learn.
 
-##Second, the game’s concept:
-###a samurai living in a luxurious house is suddenly invaded by zombies and goblins. He must defend both his home and himself—and he succeeds.
+## Second, the game’s concept:
+### A samurai living in a luxurious house is suddenly invaded by zombies and goblins. He must defend both his home and himself—and he succeeds.
 
-####screenshot
+#### screenshot
 <img width="1545" height="566" alt="Screenshot 2026-12-10 234319" src="https://github.com/user-attachments/assets/d8dec052-43c0-4cf3-a8b0-3e278975eb18" />
 <img width="1157" height="507" alt="Screenshot 2026-12-10 234120" src="https://github.com/user-attachments/assets/ec9a8629-25db-44c5-a21b-e22c6bf1060c" />
 <img width="1423" height="608" alt="Screenshot 2026-12-10 234001" src="https://github.com/user-attachments/assets/1937ea1b-ac2d-463e-841c-73e5c22d829e" />
