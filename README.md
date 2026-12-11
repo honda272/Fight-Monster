@@ -25,3 +25,6 @@
 
 ## Fourth, how I used AI:
 ### It helped me learn the names and functions of various tools and provided creative ideas—for instance, suggesting that the player should climb stairs rather than simply teleporting. Furthermore, since I didn’t know much about coding, the AI ​​guided me through the necessary steps to achieve specific mechanics. For example, when I wanted to switch to a different scene upon pressing a button, the AI ​​helped me implement it, explained how it worked, and ensured I actually learned the process so I could do it myself in the future.
+
+## Fourth, regarding controls:
+### movement is handled via the arrow keys, and attacking is mapped to three different keys—B, V, and the spacebar. Also, please note that when selecting a level, there is a slight delay; the game does not launch immediately—it takes about 5 seconds to load. I haven't been able to resolve this issue, and I apologize for the delay in providing the 'README' file. As I mentioned previously, this is the first game I have ever uploaded to 'Hack Club'.
